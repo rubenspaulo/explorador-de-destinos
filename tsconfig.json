@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "ESNext",
+    "lib": ["esnext", "DOM"],
+    "strict": true,
+    "sourceMap": true,
+    "skipLibCheck": true
+  }
+}
